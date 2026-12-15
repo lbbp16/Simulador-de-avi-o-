@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Simulador de Voo</title>
+<meta name="description" content="Simulador de voo 3D arcade com mapa infinito e 10 fases. Feito com Three.js.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hud"><div id="sp">0<small>km/h</small></div><div id="al">0<small>altitude m</small></div><div id="ds">0<small>até o anel m</small></div><div id="sc">0<small>anéis</small></div></div>
+<div id="msg"></div>
+<button id="cam">📷 Cabine</button>
+<button id="menu">☰ Menu</button>
+<div id="stick"><div id="knob"></div></div>
+<div id="thl">Potência</div><input id="thr" type="range" min="0" max="100" value="60">
+<div id="ov"><h1 id="ovh"></h1><p id="ovt"></p><button id="go">Voar</button><div id="mn"><button id="cont">▶ Continuar partida</button><button id="new">✨ Nova partida</button></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
